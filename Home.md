@@ -13,7 +13,6 @@ some probably outdated information for users and project managers is still avail
 * [[user-examples]]
 * [[user-troubleshooting]]
 * [current-issues](./current-issues)
-
 * [[pm-howdoi]]
 * [[pm-svn-branches]]
 * [[pm-svn-cmds]]
@@ -27,3 +26,5 @@ some probably outdated information for users and project managers is still avail
 Documentation for current BuildTools can be found at https://coin-or-tools.github.io/BuildTools.
 
 Documentation for BuildTools 0.6--0.8 can be found at https://github.com/coin-or-tools/BuildTools/tree/stable/0.8/docs .
+
+Documentation for BuildTools 0.5 can be found at https://github.com/coin-or-tools/BuildTools/tree/stable/0.5/docs .
